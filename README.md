@@ -9,6 +9,14 @@ This is my final project for CSYE 7270 Building Virtual Environments course at N
 This is a top down puzzle game. The main characters, Lucas and Alice are trapped
 in a haunted mansion and must figure out how to escape.
 
+## Screenshots
+
+<img src="Screenshots/TitleScreen.png" width="75%"/>
+
+<img src="Screenshots/Gameplay1.png" width="75%"/>
+
+<img src="Screenshots/Gameplay2.png" width="75%"/>
+
 ## Unity Asset Credits
 
 Hand Painted Textures: Stone Tiles by Little Sweet Daemon
